@@ -1,0 +1,45 @@
+
+.container {
+    width: 950px;
+    background-color: #eaeaea;
+}
+
+.top-nav {
+    height: 150px;
+    background-color: #ffcc00;
+    margin: 10px;
+}
+
+.side-nav {
+    height: 380px;
+    width: 225px;
+    background-color: #66ccff;
+    display: inline-block;
+    margin: 10px;
+}
+
+.main {
+    height: 400px;
+    width: 700px;
+    margin-top: px;
+    background-color:deeppink;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.sub-content {
+    height: 200px;
+    width: 210px;
+    background-color:mediumblue;
+    padding: 2px;
+    margin: 8px;
+    display: inline-block;;    
+}
+
+#advertisement {
+    height: 120px;
+    width: 660px;
+    background-color: #33cc33;
+    margin: 10px;
+    display: inline-block;
+}
